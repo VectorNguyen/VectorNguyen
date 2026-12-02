@@ -6,12 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=560&lines=Software+Engineering+%40+FPT+University;Frontend+%26+Full-Stack+Developer+(React+%2F+Next.js);Building+practical+web+apps+for+everyday+problems" alt="Typing SVG" />
 </p>
 
-<p>
-  <a href="mailto:thangnguyengia.se@gmail.com">
-    <img src="https://img.shields.io/badge/thangnguyengia.se%40gmail.com-1E293B?style=flat&logo=gmail&logoColor=EA4335" alt="Email" />
-  </a>
-</p>
-
 </div>
 
 ---
@@ -33,3 +27,9 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,nodejs,dotnet,postgres,supabase,docker,figma,git,vercel" alt="Tech Stack" />
 </p>
+
+---
+
+### 📫 Contact
+
+✉️ [thangnguyengia.se@gmail.com](mailto:thangnguyengia.se@gmail.com)
