@@ -3,7 +3,7 @@
 # Hi, I'm Vector 👋
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=560&lines=Software+Engineering+%40+FPT+University;Frontend+%26+Full-Stack+Developer+(React+%2F+Next.js);Building+practical+web+apps+for+everyday+problems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=560&lines=Software+Engineering+%40+FPT+University;Frontend+%26+Full-Stack+Developer+(React);Building+practical+web+apps+for+everyday+problems" alt="Typing SVG" />
 </p>
 
 </div>
