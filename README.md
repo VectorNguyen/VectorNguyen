@@ -3,11 +3,10 @@
 # Hi, I'm Vector 👋
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=560&lines=Software+Engineering+%40+FPT+University;Frontend+%26+Full-Stack+Developer+(React);Building+practical+web+apps+for+everyday+problems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=580&lines=Software+Engineering+%40+FPT+University;Frontend+Developer+%26+UI+Builder;System+Specification+%26+QA+Testing;Building+practical+web+apps+for+everyday+problems" alt="Typing SVG" />
 </p>
 
 </div>
-
 ---
 
 ### 🚀 Featured Projects
