@@ -6,7 +6,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1400&color=38BDF8&center=true&vCenter=true&width=640&lines=IT+Student+%40+FPT+University;Building+small%2C+practical+apps+for+everyday+life;Spec-Driven+Development+%26+Human-in-the-Loop+AI" alt="Typing SVG" />
 </p>
 
-📍 Hanoi · Ho Chi Minh City, Vietnam | ✉️ [thangnguyengia.se@gmail.com](mailto:thangnguyengia.se@gmail.com)
+📍 Vietnam (Hanoi · Ho Chi Minh City) · Open to international & remote opportunities
+
+✉️ [thangnguyengia.se@gmail.com](mailto:thangnguyengia.se@gmail.com)
 
 </div>
 
