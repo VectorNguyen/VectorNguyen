@@ -6,7 +6,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1400&color=38BDF8&center=true&vCenter=true&width=640&lines=IT+Student+%40+FPT+University;Building+small%2C+practical+apps+for+everyday+life;Spec-Driven+Development+%26+Human-in-the-Loop+AI" alt="Typing SVG" />
 </p>
 
-📍 Hanoi → Ho Chi Minh City, Vietnam · ✉️ [thangnguyengia.se@gmail.com](mailto:thangnguyengia.se@gmail.com)
+📍 Hanoi & Ho Chi Minh City, Vietnam · ✉️ [thangnguyengia.se@gmail.com](mailto:thangnguyengia.se@gmail.com)
 
 </div>
 
@@ -44,9 +44,11 @@ I took a longer road into tech — a vocational diploma in automation first, the
 
 ## ⚙️ Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,cs,react,nextjs,vite,tailwind,nodejs,dotnet,postgres,supabase,firebase,docker,figma,git,vercel" alt="Tech Stack" />
-</p>
+| Layer | Technologies |
+|---|---|
+| **Frontend** | <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind&perline=6" height="36" alt="Frontend stack" /> |
+| **Backend & Database** | <img src="https://skillicons.dev/icons?i=nodejs,postgres,supabase,firebase&perline=4" height="36" alt="Backend and database stack" /> |
+| **Deploy & Tools** | <img src="https://skillicons.dev/icons?i=vercel,docker,git,figma&perline=4" height="36" alt="Deploy and tools" /> |
 
 ---
 
