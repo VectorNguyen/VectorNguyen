@@ -5,7 +5,7 @@
 **Software Engineering @ FPT University · Ho Chi Minh City, Vietnam**
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1400&color=38BDF8&center=true&vCenter=true&width=640&lines=Full-Stack+Web+Builder+%26+Product-Minded+Engineer;Spec-Driven+Development+%26+Human-in-the-Loop+AI;Shipping+tested%2C+real-world+apps+from+spec+to+production" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1400&color=38BDF8&center=true&vCenter=true&width=640&lines=Building+small%2C+practical+apps+for+everyday+life;Turning+small+real-world+frictions+into+working+tools;Spec-Driven+Development+%26+Human-in-the-Loop+AI" alt="Typing SVG" />
 </p>
 
 [![Email](https://img.shields.io/badge/Email-thangnguyengia.se%40gmail.com-111111?style=flat-square&logo=gmail&logoColor=white)](mailto:thangnguyengia.se@gmail.com)
@@ -15,13 +15,17 @@
 
 ---
 
+### 👋 About Me
+
+I enjoy noticing the small, everyday frictions around me and building focused, practical apps to see if they actually work in real life — whether that's a voice-and-3D bookkeeping ledger for my mom's coffee cart (**Sổ Quán 007**), a realistic interview practice room for CS students (**DevMock**), or a privacy-first way for friends not to lose each other in a crowd (**Tagalong**).
+
+I'm less interested in building flashy demos for the sake of a framework, and more interested in **putting small tools in real people's hands, watching where they get stuck, and iterating until they genuinely help**.
+
 ### 💡 How I Build
 
-I focus on turning everyday problems into shipped, maintainable web applications using **Spec-Driven Development (SDD)** and **Human-in-the-Loop AI Orchestration**:
-
-- **Spec before code:** define clear user pain points, acceptance criteria (`AC-xx`), and explicit *out-of-scope* boundaries before writing implementation code.
-- **Evidence over assumptions:** back every feature with automated tests (unit, security rules, E2E across viewports), clean PRs, and real-device feedback loops.
-- **Practical engineering:** prioritize usability, database integrity, and simplicity over hype or unnecessary abstractions.
+- **Start from real life, write the spec first:** define the actual user problem, acceptance criteria (`AC-xx`), and explicit *out-of-scope* boundaries before writing code.
+- **Human-in-the-Loop AI orchestration:** use AI for execution speed while keeping architecture, product trade-offs, and review gates firmly human-led.
+- **Verify with evidence:** back every feature with automated tests (unit, security rules, E2E across viewports) and real-device usage.
 
 ---
 
@@ -47,7 +51,5 @@ I focus on turning everyday problems into shipped, maintainable web applications
 ---
 
 ### 📫 Contact
-
-Open to **Intern / Fresher Software Engineer (Frontend / Full-Stack)** opportunities and interesting product collaborations:
 
 ✉️ [thangnguyengia.se@gmail.com](mailto:thangnguyengia.se@gmail.com)
