@@ -2,10 +2,10 @@
 
 # Hi, I'm Vector (Nguyễn Gia Thắng) 👋
 
-**Software Engineering @ FPT University · Ho Chi Minh City, Vietnam**
+**IT Student @ FPT University · Front-end Developer (React) · Ho Chi Minh City, Vietnam**
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1400&color=38BDF8&center=true&vCenter=true&width=640&lines=Building+small%2C+practical+apps+for+everyday+life;Turning+small+real-world+frictions+into+working+tools;Spec-Driven+Development+%26+Human-in-the-Loop+AI" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1400&color=38BDF8&center=true&vCenter=true&width=640&lines=Front-end+Developer+(React)+%26+Everyday+Problem-Solver;Building+small%2C+practical+apps+for+real+life;Spec-Driven+Development+%26+Human-in-the-Loop+AI" alt="Typing SVG" />
 </p>
 
 [![Email](https://img.shields.io/badge/Email-thangnguyengia.se%40gmail.com-111111?style=flat-square&logo=gmail&logoColor=white)](mailto:thangnguyengia.se@gmail.com)
@@ -17,15 +17,20 @@
 
 ### 👋 About Me
 
-I enjoy noticing the small, everyday frictions around me and building focused, practical apps to see if they actually work in real life — whether that's a voice-and-3D bookkeeping ledger for my mom's coffee cart (**Sổ Quán 007**), a realistic interview practice room for CS students (**DevMock**), or a privacy-first way for friends not to lose each other in a crowd (**Tagalong**).
+Hi, I'm **Vector** — an IT student at **FPT University** on my way to becoming a **Front-end Developer (React)**.
 
-I'm less interested in building flashy demos for the sake of a framework, and more interested in **putting small tools in real people's hands, watching where they get stuck, and iterating until they genuinely help**.
+I took a longer road into tech (a vocational diploma in automation first, then university), and it taught me one thing: **once I commit to something, I see it through.**
 
-### 💡 How I Build
+- 💡 **Everyday problem-solver** — I enjoy spotting small, real-life frictions around me and building focused apps to test whether they actually help in the real world: a 3D & voice bookkeeping ledger for my mom's coffee cart (**Sổ Quán 007**), a realistic interview practice room for CS students (**DevMock**), and a privacy-first outing tracker for friends (**Tagalong**).
+- 🤝 **Team connector** — in group projects, I'm the one who keeps everyone aligned, follows up, and makes sure things actually ship.
+- 🌏 **Adaptable** — studied a semester abroad in **Malaysia** and enjoy working in new, diverse environments.
+- 🌿 **Outside of code** — 🏋️ Gym regular · 📚 Book lover · 💛 Volunteer · balanced lifestyle.
+
+### 🛠️ How I Build
 
 - **Start from real life, write the spec first:** define the actual user problem, acceptance criteria (`AC-xx`), and explicit *out-of-scope* boundaries before writing code.
 - **Human-in-the-Loop AI orchestration:** use AI for execution speed while keeping architecture, product trade-offs, and review gates firmly human-led.
-- **Verify with evidence:** back every feature with automated tests (unit, security rules, E2E across viewports) and real-device usage.
+- **Verify with evidence:** put small tools in real people's hands, watch where they get stuck, and back every iteration with automated tests (unit, security rules, E2E across viewports).
 
 ---
 
@@ -42,7 +47,7 @@ I'm less interested in building flashy demos for the sake of a framework, and mo
 
 ---
 
-### 🛠️ Tech Stack
+### ⚙️ Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,cs,react,nextjs,vite,tailwind,threejs,nodejs,dotnet,postgres,supabase,firebase,docker,figma,git,vercel" alt="Tech Stack" />
