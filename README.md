@@ -6,13 +6,13 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1400&color=38BDF8&center=true&vCenter=true&width=640&lines=IT+Student+%40+FPT+University;Building+small%2C+practical+apps+for+everyday+life;Spec-Driven+Development+%26+Human-in-the-Loop+AI" alt="Typing SVG" />
 </p>
 
-Ho Chi Minh City, Vietnam · [thangnguyengia.se@gmail.com](mailto:thangnguyengia.se@gmail.com)
+📍 Hanoi → Ho Chi Minh City, Vietnam · ✉️ [thangnguyengia.se@gmail.com](mailto:thangnguyengia.se@gmail.com)
 
 </div>
 
 ---
 
-## About Me
+## 👋 About Me
 
 I took a longer road into tech — a vocational diploma in automation first, then university — and it taught me one thing: **once I commit to something, I see it through.**
 
@@ -21,7 +21,7 @@ I took a longer road into tech — a vocational diploma in automation first, the
 - **Adaptable** — studied a semester abroad in **Malaysia** and enjoy working in new, diverse environments.
 - **Outside of code** — gym regular, book lover, volunteer, and a believer in a balanced lifestyle.
 
-## How I Build
+## 🛠️ How I Build
 
 - **Start from real life, write the spec first:** define the actual user problem, acceptance criteria (`AC-xx`), and explicit *out-of-scope* boundaries before writing code.
 - **Human-in-the-Loop AI orchestration:** use AI for execution speed while keeping architecture, product trade-offs, and review gates firmly human-led.
@@ -29,7 +29,7 @@ I took a longer road into tech — a vocational diploma in automation first, the
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
 | Project | Highlights | Stack | Links |
 |---|---|---|---|
@@ -42,7 +42,7 @@ I took a longer road into tech — a vocational diploma in automation first, the
 
 ---
 
-## Tech Stack
+## ⚙️ Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,cs,react,nextjs,vite,tailwind,nodejs,dotnet,postgres,supabase,firebase,docker,figma,git,vercel" alt="Tech Stack" />
@@ -50,6 +50,6 @@ I took a longer road into tech — a vocational diploma in automation first, the
 
 ---
 
-## Contact
+## 📫 Contact
 
 [thangnguyengia.se@gmail.com](mailto:thangnguyengia.se@gmail.com)
