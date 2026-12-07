@@ -14,11 +14,11 @@
 
 ## 👋 About Me
 
-I took a longer road into tech — a vocational diploma in automation first, then university — and it taught me one thing: **once I commit to something, I see it through.**
+Inspired early on by my dad's tech company, my path into software wasn't a straight line — I started with a fascination for machinery, robotics, and industrial control, earning a vocational diploma in **automation** before getting hooked on **embedded programming**, moving into **IT at university**, and now working toward **further studies in Australia**. That longer road taught me one thing: **once I commit to something, I see it through.**
 
 - **Everyday problem-solver** — I enjoy noticing small, real-life frictions around me and building focused apps to see if they actually help in the real world: a 3D & voice bookkeeping ledger for my mom's coffee cart (**Sổ Quán 007**), a realistic interview practice room for CS students (**DevMock**), and a privacy-first outing tracker for friends (**Tagalong**).
 - **Team connector** — in group projects, I'm the one who keeps everyone aligned, follows up, and makes sure things actually ship.
-- **Adaptable** — studied a semester abroad in **Malaysia** and enjoy working in new, diverse environments.
+- **Adaptable** — having traveled across several countries in **Southeast Asia** and taken courses abroad (including a semester in **Malaysia**), I settle quickly into new cultures and team environments.
 - **Outside of code** — gym regular, book lover, volunteer, and a believer in a balanced lifestyle.
 
 ## 🛠️ How I Build
