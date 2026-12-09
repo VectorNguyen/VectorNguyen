@@ -26,6 +26,8 @@
 - **AI as a teammate, not the driver:** AI speeds up the coding; I own the decisions, the trade-offs and the review.
 - **Prove it works:** every feature is backed by automated tests, from unit tests to end-to-end tests on phone-sized screens.
 
+The whole process is packaged as a reusable template: **[spec-first-template](https://github.com/VectorNguyen/spec-first-template)**.
+
 ---
 
 ## 🚀 Featured Projects
