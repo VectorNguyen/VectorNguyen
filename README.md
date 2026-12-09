@@ -6,8 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1400&color=38BDF8&center=true&vCenter=true&width=640&lines=Aspiring+Software+Developer;IT+Student+%40+FPT+University;Building+small%2C+practical+apps+for+everyday+life" alt="Typing SVG" />
 </p>
 
-**Aspiring Software Developer · IT student at FPT University · open to internships**
-
 📍 Vietnam (Hanoi · Ho Chi Minh City) · Open to international & remote opportunities<br/>
 ✉️ [thangnguyengia.se@gmail.com](mailto:thangnguyengia.se@gmail.com)
 
@@ -36,25 +34,21 @@ I started in **automation & industrial control** before moving into **IT at univ
 
 | Project | What it does | Stack | Links |
 |---|---|---|---|
-| **[Sổ Quán](https://github.com/VectorNguyen/Local-cafe-007)**<br/><sub>Coffee shop ledger</sub> | A bookkeeping app my mom uses every day for her small coffee shop. She taps objects on a 3D coffee cart, snaps a supplier receipt, or just says what happened, and stock, cash and customer debts update. | `React 19` · `Three.js` · `Firebase` · `Gemini` | [**Live Demo**](https://vectornguyen.github.io/Local-cafe-007/) · [Code](https://github.com/VectorNguyen/Local-cafe-007) |
-| **[GymMate](https://github.com/VectorNguyen/GymMate)**<br/><sub>Gym plans for beginners</sub> | Built for my friends: beginners answer four questions and get a weekly plan with form tips for every exercise, and experienced friends who are too busy to train together compete on a shared lifting leaderboard. | `React 19` · `TypeScript` · `Firebase` · `PWA` | [**Live Demo**](https://vectornguyen.github.io/GymMate/) · [Code](https://github.com/VectorNguyen/GymMate) |
-| **[Tagalong](https://github.com/VectorNguyen/tagalong)**<br/><sub>Group outings without getting lost</sub> | Friends on an outing see each other live on one map, get an alert when someone drifts away from the group, call each other in one tap, and let AI plan a multi-stop route from a typed or spoken request. Vietnamese & English, with push notifications. | `Next.js 15` · `Supabase` · `MapLibre` · `PWA` | [**Live Demo**](https://tagalong-one.vercel.app) · [Code](https://github.com/VectorNguyen/tagalong) |
-| **[DevMock](https://github.com/VectorNguyen/fresher-interview-prep)**<br/><sub>Interview practice</sub> | Practice technical interview questions for IT interns and freshers by voice or text, with a timer, hints in practice mode, a strict exam mode, and a scored report at the end. | `React 19` · `TypeScript` · `Supabase` · `Gemini` | [**Live Demo**](https://fresher-interview-prep.vercel.app) · [Code](https://github.com/VectorNguyen/fresher-interview-prep) |
-| **[RoomBook](https://github.com/VectorNguyen/roombook)**<br/><sub>Study room booking</sub> | Full-stack booking site for study rooms where the database itself guarantees two people can never book the same slot. | `React 19` · `Hono` · `PostgreSQL` · `Vercel` | [**Live Demo**](https://roombook-mvp-phi.vercel.app) · [Code](https://github.com/VectorNguyen/roombook) |
+| **[SafeSpace](https://github.com/VectorNguyen/SafeSpace)**<br/><sub>Team capstone · storage rental</sub> | Our FPT University capstone: a full platform for renting self-storage units across 12 facilities, with 5 user roles, online payments, digital contracts and QR door access. Built and defended as a team. | `React 19` · `Vite` · `Team project` | [**Live Demo**](https://vectornguyen.github.io/SafeSpace/) · [Code](https://github.com/VectorNguyen/SafeSpace) |
+| **[Tagalong](https://github.com/VectorNguyen/tagalong)**<br/><sub>Group outings without getting lost</sub> | Friends on an outing see each other live on one map, get an alert when someone drifts away from the group, call each other in one tap, and let AI plan a multi-stop route from a typed or spoken request. Vietnamese & English, with push notifications. | `Next.js` · `Supabase` · `PWA` | [**Live Demo**](https://tagalong-one.vercel.app) · [Code](https://github.com/VectorNguyen/tagalong) |
+| **[Sổ Quán](https://github.com/VectorNguyen/coffee-shop-ledger)**<br/><sub>Coffee shop ledger</sub> | A bookkeeping app my mom uses every day for her small coffee shop. She taps objects on a 3D coffee cart, snaps a supplier receipt, or just says what happened, and stock, cash and customer debts update. | `React 19` · `Firebase` · `Gemini` | [**Live Demo**](https://vectornguyen.github.io/coffee-shop-ledger/) · [Code](https://github.com/VectorNguyen/coffee-shop-ledger) |
+| **[RoomBook](https://github.com/VectorNguyen/roombook)**<br/><sub>Study room booking</sub> | Full-stack booking site for study rooms where the database itself guarantees two people can never book the same slot. | `React 19` · `PostgreSQL` · `Vercel` | [**Live Demo**](https://roombook-mvp-phi.vercel.app) · [Code](https://github.com/VectorNguyen/roombook) |
+| **[DevMock](https://github.com/VectorNguyen/fresher-interview-prep)**<br/><sub>Interview practice</sub> | Practice technical interview questions for IT interns and freshers by voice or text, with a timer, hints in practice mode, a strict exam mode, and a scored report at the end. | `React 19` · `Supabase` · `Gemini` | [**Live Demo**](https://fresher-interview-prep.vercel.app) · [Code](https://github.com/VectorNguyen/fresher-interview-prep) |
+| **[GymMate](https://github.com/VectorNguyen/GymMate)**<br/><sub>Gym plans for beginners</sub> | Built for my friends: beginners answer four questions and get a weekly plan with form tips for every exercise, and experienced friends who are too busy to train together compete on a shared lifting leaderboard. | `React 19` · `Firebase` · `PWA` | [**Live Demo**](https://vectornguyen.github.io/GymMate/) · [Code](https://github.com/VectorNguyen/GymMate) |
 
-Team & course projects: [SafeSpace](https://github.com/VectorNguyen/SafeSpace) (warehouse rental management, C#/.NET) · [AI Showcase Voting](https://github.com/VectorNguyen/ai-showcase-voting)
+Other projects: [AI Showcase Voting](https://github.com/VectorNguyen/ai-showcase-voting)
 
 ---
 
 ## ⚙️ Tech Stack
 
-| Area | Technologies |
-|---|---|
-| **Front-end** | TypeScript · JavaScript · React · Next.js · Vite · Tailwind CSS · Three.js |
-| **Back-end & data** | Node.js · Hono · C# / .NET · PostgreSQL · SQL Server · Supabase · Firebase |
-| **Testing** | Vitest · Playwright · Firebase emulator rules tests |
-| **Tools & delivery** | Git · GitHub Actions · Vercel · GitHub Pages · Docker · Figma |
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,threejs,nodejs,cs,dotnet,postgres,supabase,firebase,git,vercel,figma&perline=8" height="40" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,supabase,firebase,git,vercel,figma&perline=9" height="40" alt="TypeScript, React, Next.js, Tailwind CSS, Supabase, Firebase, Git, Vercel, Figma" />
 </p>
+
+<p align="center">TypeScript · React · Next.js · Tailwind CSS · Supabase · Firebase · Git · Vercel · Figma</p>
