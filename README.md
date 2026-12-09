@@ -15,8 +15,6 @@
 
 ## 👋 About Me
 
-I started in **automation & industrial control** before moving into **IT at university**. Once I commit to something, I see it through.
-
 - **I build for real people around me:** my mom's coffee shop, my friends at the gym, my group when we go out together.
 - **Team connector:** in group projects I'm usually the one keeping everyone aligned, following up, and making sure things ship.
 - **Adaptable:** studied a semester abroad in **Malaysia** and traveled to a few other countries in Asia.
